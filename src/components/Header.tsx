@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import { Home, User, FileText, Award, Mail, FlaskConical, Calendar, Menu, X } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
-import TickerBar from './TickerBar';
+import { useLocation, useNavigate } from 'react-router-dom';
 
 const Header = () => {
   const navigate = useNavigate();
+  const location = useLocation();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   const scrollToSection = (sectionId: string) => {
@@ -12,7 +12,7 @@ const Header = () => {
     setIsMobileMenuOpen(false);
     
     // First navigate to home page if not already there
-    if (window.location.pathname !== '/') {
+    if (location.pathname !== '/') {
       navigate('/');
       // Wait for navigation to complete before scrolling
       setTimeout(() => {
@@ -40,7 +40,6 @@ const Header = () => {
 
   return (
     <header className="fixed top-0 w-full bg-background/90 backdrop-blur-sm border-b border-border z-50">
-      <TickerBar />
       <div className="container mx-auto px-4 sm:px-6 py-4">
         <nav className="flex items-center justify-between">
           <div 
