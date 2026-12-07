@@ -23,9 +23,9 @@ const Index = () => {
               <div className="text-left space-y-4 order-2 md:order-1">
                 <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
                   I am Julius I. Jimenez, a Professional Agricultural and Biosystems Engineer 
-                  (Lic.#8633) and PhD Scholar specializing in Remote Sensing and Geographic 
-                  Information Systems. Currently pursuing dual doctorate degrees at Asian 
-                  Institute of Technology, Thailand, and Indian Institute of Technology, Roorkee, India.
+                  (Lic.#8633) and Faculty Researcher specializing in Remote Sensing and Geographic 
+                  Information Systems. Holds doctorate degrees from the Asian 
+                  Institute of Technology, Thailand, and the Indian Institute of Technology, Roorkee, India.
                 </p>
                 <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
                   As Center Head of the Geospatial Data Science and Technology Center (GeoSpaDa Hub) 
@@ -34,7 +34,7 @@ const Index = () => {
                   agricultural practices through cutting-edge geospatial technologies.
                 </p>
               </div>
-              <div className="bg-gradient-to-br from-blue-500 to-green-500 rounded-lg p-6 sm:p-8 text-white order-1 md:order-2">
+              <div className="bg-gradient-to-br from-blue-800 to-green-700 rounded-lg p-6 sm:p-8 text-white order-1 md:order-2">
                 <h3 className="text-xl sm:text-2xl font-bold mb-4">Research Focus</h3>
                 <ul className="space-y-2 text-sm sm:text-base">
                   <li>• Integrated Water Resources Management (IWRM)</li>
@@ -60,7 +60,7 @@ const Index = () => {
       <footer className="bg-muted py-6 sm:py-8 border-t">
         <div className="container mx-auto px-4 sm:px-6 text-center">
           <p className="text-sm sm:text-base text-muted-foreground">
-            © 2024 Julius I. Jimenez. All rights reserved. | Professional Agricultural and Biosystems Engineer | PhD Scholar
+            © 2024 Julius I. Jimenez. All rights reserved. | Professional Agricultural and Biosystems Engineer | Faculty Researcher
           </p>
         </div>
       </footer>
