@@ -56,7 +56,7 @@ const HeroSection = () => {
                 <div className="w-48 h-48 sm:w-64 sm:h-64 md:w-72 md:h-72 lg:w-80 lg:h-80 xl:w-96 xl:h-96 rounded-full overflow-hidden shadow-2xl border-4 sm:border-6 md:border-8 border-white/80 bg-gradient-to-br from-blue-100 to-green-100 backdrop-blur-sm transition-all duration-300 hover:scale-105">
                   <img 
                     src={`${import.meta.env.BASE_URL}lovable-uploads/5e2a5d8f-b3f3-4cba-b8dd-df8814ef6353.png`}
-                    alt="Julius I. Jimenez - Professional Agricultural and Biosystems Engineer"
+                    alt="Julius Incillo Jimenez, PhD - Professional Agricultural and Biosystems Engineer"
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -70,7 +70,7 @@ const HeroSection = () => {
             <div className="order-1 lg:order-2 text-center lg:text-left space-y-6 sm:space-y-8">
               <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl 2xl:text-7xl font-bold text-white mb-4 sm:mb-6 leading-tight animate-fadeIn">
                 <span className="bg-gradient-to-r from-blue-200 via-white to-green-200 bg-clip-text text-transparent">
-                  Julius I. Jimenez
+                  Julius Incillo Jimenez, PhD
                 </span>
               </h1>
               <p className="text-sm sm:text-lg md:text-xl lg:text-2xl text-blue-100 mb-6 sm:mb-8 animate-slideUp" style={{ animationDelay: '0.2s' }}>
