@@ -2,7 +2,11 @@
 import React from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { FlaskConical, MapPin, Users, Target } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { FlaskConical, MapPin, Users, Target, GraduationCap, ExternalLink } from 'lucide-react';
+
+const ADAL_URL =
+  'https://script.google.com/a/macros/mmsu.edu.ph/s/AKfycbwvjCKNZ3Wub30QETwElbDo2z_WLcF3wZ7sfQSJhHQcCzCHqI_2g5_JO-gIZTk-txzx/exec';
 
 const ResearchLaboratorySection = () => {
   return (
@@ -94,6 +98,45 @@ const ResearchLaboratorySection = () => {
                   <Badge variant="secondary">Satellite Image Processing</Badge>
                   <Badge variant="secondary">Spatial Statistics</Badge>
                 </div>
+              </div>
+            </CardContent>
+          </Card>
+
+          <Card className="mt-8 hover:shadow-lg transition-shadow duration-200 border-l-4 border-l-blue-800">
+            <CardHeader>
+              <div className="flex items-center gap-4">
+                <div className="p-3 bg-gradient-to-br from-blue-800 to-green-600 rounded-lg text-white">
+                  <GraduationCap size={32} />
+                </div>
+                <div>
+                  <CardTitle className="text-2xl mb-2">Maestro JuJu ADAL</CardTitle>
+                  <Badge className="bg-gradient-to-r from-blue-800 to-green-600 text-white font-semibold">
+                    Digital Classroom
+                  </Badge>
+                </div>
+              </div>
+            </CardHeader>
+            <CardContent>
+              <p className="text-muted-foreground mb-4">
+                A web-based classroom I built for my MMSU classes, currently used for AE 11 and
+                NSTP-CWTS 2. It brings class posts, assignments, group submissions and grading
+                into one place.
+              </p>
+              <ul className="space-y-2 text-muted-foreground mb-6">
+                <li>• Class announcements and assignments with due dates and late flags</li>
+                <li>• Group formation and one submission per group</li>
+                <li>• Scoring, including offline activities, with gradebook export to CSV</li>
+              </ul>
+              <div className="flex flex-col sm:flex-row sm:items-center gap-3">
+                <Button asChild className="bg-gradient-to-r from-blue-800 to-green-600 hover:from-blue-900 hover:to-green-700 text-white font-semibold">
+                  <a href={ADAL_URL} target="_blank" rel="noopener noreferrer">
+                    Open ADAL
+                    <ExternalLink className="ml-2" size={16} />
+                  </a>
+                </Button>
+                <p className="text-sm text-muted-foreground">
+                  Sign in with your MMSU Google account. Access is limited to MMSU users.
+                </p>
               </div>
             </CardContent>
           </Card>
