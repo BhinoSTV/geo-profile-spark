@@ -43,11 +43,12 @@ const Header = () => {
       <div className="container mx-auto px-4 sm:px-6 py-4">
         <nav className="flex items-center justify-between">
           <div 
-            className="text-xl sm:text-2xl font-bold text-primary cursor-pointer"
+            className="text-xl sm:text-2xl font-bold text-primary cursor-pointer whitespace-nowrap"
             onClick={() => navigate('/')}
           >
-            <span className="hidden sm:inline">Julius I. Jimenez</span>
-            <span className="sm:hidden">J.I. Jimenez</span>
+            <span className="hidden xl:inline">Julius Incillo Jimenez, PhD</span>
+            <span className="hidden sm:inline lg:hidden">Julius I. Jimenez, PhD</span>
+            <span className="sm:hidden lg:inline xl:hidden">J.I. Jimenez, PhD</span>
           </div>
           
           {/* Desktop Navigation */}
