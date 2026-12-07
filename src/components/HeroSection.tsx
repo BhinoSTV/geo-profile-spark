@@ -30,8 +30,8 @@ const HeroSection = () => {
         {/* Grid overlay for GIS feel */}
         <div className="absolute inset-0 opacity-10" style={{
           backgroundImage: `
-            linear-gradient(rgba(59, 130, 246, 0.5) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(59, 130, 246, 0.5) 1px, transparent 1px)
+            linear-gradient(rgba(198, 161, 91, 0.35) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(198, 161, 91, 0.35) 1px, transparent 1px)
           `,
           backgroundSize: '50px 50px'
         }}></div>
@@ -61,7 +61,7 @@ const HeroSection = () => {
                   />
                 </div>
                 <div className="absolute -bottom-2 sm:-bottom-3 md:-bottom-4 -right-2 sm:-right-3 md:-right-4 bg-gradient-to-r from-blue-600 to-green-600 text-white px-2 py-1 sm:px-4 sm:py-2 md:px-6 md:py-2 rounded-full shadow-lg text-xs sm:text-sm md:text-base animate-pulse">
-                  <span className="font-semibold">PhD Scholar</span>
+                  <span className="font-semibold">Faculty Researcher</span>
                 </div>
               </div>
             </div>
@@ -74,7 +74,7 @@ const HeroSection = () => {
                 </span>
               </h1>
               <p className="text-sm sm:text-lg md:text-xl lg:text-2xl text-blue-100 mb-6 sm:mb-8 animate-slideUp" style={{ animationDelay: '0.2s' }}>
-                Professional Agricultural and Biosystems Engineer | PhD Scholar
+                Professional Agricultural and Biosystems Engineer | Faculty Researcher
               </p>
               <p className="text-sm sm:text-base md:text-lg text-blue-200 mb-8 sm:mb-10 max-w-2xl leading-relaxed mx-auto lg:mx-0 animate-slideUp" style={{ animationDelay: '0.4s' }}>
                 Specializing in Remote Sensing, GIS, Water Resources Management, and Climate Change Adaptation.
