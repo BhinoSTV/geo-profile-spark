@@ -36,7 +36,7 @@ const cvData: CVEntry[] = [
     institution: 'Asian Institute of Technology',
     location: 'Pathum Thani, Thailand',
     year: '2022-Present',
-    description: 'PhD Scholar/Candidate in Remote Sensing and GIS applications for water resources management',
+    description: 'Doctoral research in Remote Sensing and GIS applications for water resources management',
     tags: ['Remote Sensing', 'GIS', 'Water Resources', 'Climate Change']
   },
   {
@@ -46,7 +46,7 @@ const cvData: CVEntry[] = [
     institution: 'Indian Institute of Technology - Roorkee',
     location: 'Uttarakhand, India',
     year: '2022-Present',
-    description: 'Dual doctorate degree program focusing on water resources development and management',
+    description: 'Doctoral degree focusing on water resources development and management',
     tags: ['Water Resources', 'Hydrology', 'Groundwater']
   },
   {
