@@ -22,7 +22,7 @@ const Index = () => {
             <div className="grid md:grid-cols-2 gap-8 lg:gap-12 items-center">
               <div className="text-left space-y-4 order-2 md:order-1">
                 <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
-                  I am Julius I. Jimenez, a Professional Agricultural and Biosystems Engineer 
+                  I am Julius Incillo Jimenez, PhD, a Professional Agricultural and Biosystems Engineer 
                   (Lic.#8633) and Faculty Researcher specializing in Remote Sensing and Geographic 
                   Information Systems. Holds doctorate degrees from the Asian 
                   Institute of Technology, Thailand, and the Indian Institute of Technology, Roorkee, India.
@@ -60,7 +60,7 @@ const Index = () => {
       <footer className="bg-muted py-6 sm:py-8 border-t">
         <div className="container mx-auto px-4 sm:px-6 text-center">
           <p className="text-sm sm:text-base text-muted-foreground">
-            © 2024 Julius I. Jimenez. All rights reserved. | Professional Agricultural and Biosystems Engineer | Faculty Researcher
+            © 2024 Julius Incillo Jimenez, PhD. All rights reserved. | Professional Agricultural and Biosystems Engineer | Faculty Researcher
           </p>
         </div>
       </footer>
